@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skylar Wang — Building ANSIO</title>
+<meta name="description" content="Skylar Wang. Building ANSIO — the Bloomberg Terminal for the creator economy.">
+<style>
+  :root {
+    --bg: #0b0e11;
+    --panel: #11161c;
+    --border: #1f2730;
+    --text: #d7dde3;
+    --dim: #7d8a96;
+    --accent: #e8a33d;
+    --link: #6db3f2;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  main { max-width: 760px; margin: 0 auto; padding: 72px 24px 48px; }
+  header { margin-bottom: 56px; }
+  .kicker {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+  h1 { font-size: 32px; font-weight: 650; letter-spacing: -0.01em; color: #f2f5f8; }
+  .identity { margin-top: 10px; font-size: 18px; color: var(--text); }
+  .identity strong { color: #f2f5f8; font-weight: 600; }
+  .identity .sub { display: block; margin-top: 6px; font-size: 15px; color: var(--dim); }
+  section { margin-bottom: 52px; }
+  h2 {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--dim);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+  }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+  a.card {
+    display: block;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 18px 18px 16px;
+    text-decoration: none;
+    color: var(--text);
+  }
+  a.card:hover { border-color: var(--accent); }
+  .card .name { font-weight: 600; color: #f2f5f8; font-size: 15px; }
+  .card .tag {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+    color: var(--accent);
+    margin-bottom: 8px;
+    letter-spacing: 0.06em;
+  }
+  .card .desc { margin-top: 6px; font-size: 13.5px; color: var(--dim); }
+  .card .url {
+    margin-top: 12px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--link);
+  }
+  ul.skills { list-style: none; }
+  ul.skills li {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 10px 2px;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    flex-wrap: wrap;
+  }
+  ul.skills li:last-child { border-bottom: none; }
+  ul.skills a {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 13px;
+    color: var(--link);
+    text-decoration: none;
+  }
+  ul.skills a:hover { text-decoration: underline; }
+  ul.skills .what { color: var(--dim); font-size: 13px; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 13px;
+    color: var(--dim);
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  footer a { color: var(--link); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="kicker">SKYLAR.WJY &nbsp;//&nbsp; FOUNDER</div>
+    <h1>Skylar Wang</h1>
+    <p class="identity">
+      Building <strong>ANSIO</strong> — the Bloomberg Terminal for the creator economy.
+      <span class="sub">AI GTM operator · ex-Morgan Stanley / Citi · Columbia MS Applied Analytics</span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Live Products</h2>
+    <div class="grid">
+      <a class="card" href="https://ansio-engine.vercel.app">
+        <div class="tag">FLAGSHIP</div>
+        <div class="name">ANSIO Creator Alpha Engine</div>
+        <div class="desc">Quant-style signal intelligence for creator pricing — find undervalued creators before the market does.</div>
+        <div class="url">ansio-engine.vercel.app →</div>
+      </a>
+      <a class="card" href="https://judge-paws.onrender.com">
+        <div class="tag">CONSUMER AI</div>
+        <div class="name">Judge Paws</div>
+        <div class="desc">AI relationship court — argue your case, a cat judge delivers the verdict. Voice, shareable rulings, subscriptions.</div>
+        <div class="url">judge-paws.onrender.com →</div>
+      </a>
+      <a class="card" href="https://skylarnyc.com">
+        <div class="tag">LOCAL × AI</div>
+        <div class="name">SKYLAR NYC · 纽约约会100家</div>
+        <div class="desc">100 review-curated NYC date spots with real prices, booking signals, and an interactive map.</div>
+        <div class="url">skylarnyc.com →</div>
+      </a>
+      <a class="card" href="https://skylar-life-os.vercel.app">
+        <div class="tag">PRODUCTIVITY</div>
+        <div class="name">Don't Think Mode</div>
+        <div class="desc">A life OS that removes decisions: countdown, pomodoro, and AI task sorting in one local-first PWA.</div>
+        <div class="url">skylar-life-os.vercel.app →</div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Claude Skills</h2>
+    <ul class="skills">
+      <li>
+        <a href="https://github.com/SkylarWJY/city-food-guide">city-food-guide</a>
+        <span class="what">one JSON → bilingual city-guide site with map, tracker, and email gate</span>
+      </li>
+      <li>
+        <a href="https://github.com/SkylarWJY/medical-history-report">medical-history-report</a>
+        <span class="what">structured medical-history reports from raw records</span>
+      </li>
+      <li>
+        <a href="https://github.com/SkylarWJY/skylar-reading-compass">skylar-reading-compass</a>
+        <span class="what">reading navigation and synthesis</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <a href="https://github.com/SkylarWJY">github.com/SkylarWJY</a>
+    <a href="mailto:skylar.expansio@gmail.com">skylar.expansio@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
